@@ -45,7 +45,7 @@ ctrlc = "3.5"
 # COM) da crate `windows` reduz drasticamente o código `unsafe` necessário
 # para envolver chamadas Win32 — troca deliberada de tamanho de binário por
 # segurança e legibilidade neste projeto.
-windows = "0.62"
+windows = "0.101"
 
 [profile.release]
 opt-level = "z"
